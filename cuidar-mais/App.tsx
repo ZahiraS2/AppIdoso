@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { ActivityIndicator, View, useColorScheme } from 'react-native';
 import { StatusBar } from 'expo-status-bar';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
@@ -15,12 +15,22 @@ import SignUpScreen from './src/screens/SignUpScreen';
 import HomeScreen from './src/screens/HomeScreen';
 import NewElderScreen from './src/screens/NewElderScreen';
 import ElderScreen from './src/screens/ElderScreen';
+import PairDeviceScreen from './src/screens/PairDeviceScreen';
+import ElderModeScreen from './src/screens/ElderModeScreen';
+import { useAlertasQueda } from './src/lib/useAlertasQueda';
+import { registrarPushToken } from './src/lib/notificacoes';
 
 const Stack = createNativeStackNavigator();
 
 function Routes() {
   const { user, ready } = useApp();
   const t = useTheme();
+
+  // Alerta de queda em tempo real e registro do push (só com usuário logado)
+  useAlertasQueda(!!user);
+  useEffect(() => {
+    if (user) registrarPushToken();
+  }, [user]);
   const base = useColorScheme() === 'light' ? DefaultTheme : DarkTheme;
   const navTheme = { ...base, colors: { ...base.colors, background: t.bg, card: t.bg, text: t.text, border: t.border, primary: t.primary } };
 
@@ -41,11 +51,14 @@ function Routes() {
             <Stack.Screen name="Home" component={HomeScreen} />
             <Stack.Screen name="NewElder" component={NewElderScreen} />
             <Stack.Screen name="Elder" component={ElderScreen} />
+            <Stack.Screen name="PairDevice" component={PairDeviceScreen} />
+            <Stack.Screen name="ElderMode" component={ElderModeScreen} />
           </>
         ) : (
           <>
             <Stack.Screen name="Login" component={LoginScreen} />
             <Stack.Screen name="SignUp" component={SignUpScreen} />
+            <Stack.Screen name="ElderMode" component={ElderModeScreen} />
           </>
         )}
       </Stack.Navigator>

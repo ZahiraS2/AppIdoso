@@ -43,6 +43,9 @@ export default function LoginScreen({ navigation }) {
           <Pressable onPress={() => navigation.navigate('SignUp')} accessibilityRole="button" style={{ padding: 16, alignItems: 'center' }}>
             <Text style={{ color: t.primary, fontFamily: fonts.bold, fontSize: 15 }}>Não tem conta? Criar conta</Text>
           </Pressable>
+          <Pressable onPress={() => navigation.navigate('ElderMode')} accessibilityRole="button" style={{ padding: 16, alignItems: 'center' }}>
+            <Text style={{ color: t.muted, fontFamily: fonts.bold, fontSize: 15 }}>Sou o idoso</Text>
+          </Pressable>
         </ScrollView>
       </KeyboardAvoidingView>
     </SafeAreaView>

@@ -3,6 +3,7 @@ import { Pressable, Text, View } from 'react-native';
 import { takenToday, useApp } from '../../store/AppContext';
 import { fonts, useTheme } from '../../theme';
 import { Avatar, Button, Card, Chip, ErrorText, Field, Sheet } from '../../components/ui';
+import { HistoricoQuedas } from '../../components/HistoricoQuedas';
 
 export function StatusBadge({ time }) {
   const t = useTheme();
@@ -80,6 +81,8 @@ export default function SummaryTab({ elder }) {
           </View>
         ))}
       </Card>
+
+      <HistoricoQuedas idosoId={elder.id} />
 
       <Sheet visible={open} title="Adicionar responsável" onClose={close}>
         <Field label="E-mail do responsável" value={email} onChangeText={setEmail} keyboardType="email-address" autoCapitalize="none" />
