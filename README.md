@@ -150,7 +150,7 @@ Alterações em código, ícones ou variáveis de ambiente só valem em um APK *
 | Erro de JSX no VS Code (`--jsx flag`) | A pasta `node_modules` não foi instalada; rode `npm install` e reinicie o servidor do TypeScript |
 | Falha ao enviar o projeto no `eas build` | Conexão bloqueada por VPN, firewall ou rede da instituição; tente outra rede |
 
-*Sistema de Detecção de Quedas e Vinculação de Responsáveis
+## Sistema de Detecção de Quedas e Vinculação de Responsáveis
 
 O aplicativo conta com um sistema de detecção de quedas que permite conectar o celular do idoso ao celular de um ou mais responsáveis, possibilitando o envio de notificações em situações de emergência.
 
@@ -201,7 +201,20 @@ O objetivo desse sistema é proporcionar mais segurança e autonomia aos idosos,
 A funcionalidade busca facilitar o acompanhamento à distância, reduzir o tempo de resposta em situações de risco e oferecer mais tranquilidade tanto para os idosos quanto para seus responsáveis.
 
 
-interface do Aplicativo 
+## interface do Aplicativo 
+<img width="771" height="1600" alt="WhatsApp Image 2026-11-27 at 10 57 02" src="https://github.com/user-attachments/assets/01169b12-8e34-4331-9887-7a9784b23b2b" />
+<img width="771" height="1600" alt="WhatsApp Image 2026-11-27 at 10 57 02" src="https://github.com/user-attachments/assets/f6b16f1c-d296-4104-9a58-850fef43844f" />
+<img width="765" height="1600" alt="WhatsApp Image 2026-11-27 at 10 57 02 (6)" src="https://github.com/user-attachments/assets/fecdbe6d-d753-439e-85ef-01904312b566" />
+<img width="769" height="1600" alt="WhatsApp Image 2026-11-27 at 10 57 02 (5)" src="https://github.com/user-attachments/assets/bc13fa25-44f6-4d6e-9a13-058aab9e989b" />
+<img width="763" height="1600" alt="WhatsApp Image 2026-11-27 at 10 57 02 (4)" src="https://github.com/user-attachments/assets/1acc6688-a51d-4e23-bef3-ff1d723b2e68" />
+<img width="763" height="1600" alt="WhatsApp Image 2026-11-27 at 10 57 02 (3)" src="https://github.com/user-attachments/assets/0ea04b5b-92a0-4bd7-b47f-69562d556815" />
+<img width="777" height="1600" alt="WhatsApp Image 2026-11-27 at 10 57 02 (2)" src="https://github.com/user-attachments/assets/e7932e97-fc16-4fb4-a0c5-62b11ecf049b" />
+<img width="766" height="1600" alt="WhatsApp Image 2026-11-27 at 10 57 02 (1)" src="https://github.com/user-attachments/assets/dd68752d-b1ed-4012-92e7-b28892e5fe12" />
+
+
+
+
+
 
 
 ## Próximos passos
