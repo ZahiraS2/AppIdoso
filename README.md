@@ -150,6 +150,60 @@ Alterações em código, ícones ou variáveis de ambiente só valem em um APK *
 | Erro de JSX no VS Code (`--jsx flag`) | A pasta `node_modules` não foi instalada; rode `npm install` e reinicie o servidor do TypeScript |
 | Falha ao enviar o projeto no `eas build` | Conexão bloqueada por VPN, firewall ou rede da instituição; tente outra rede |
 
+*Sistema de Detecção de Quedas e Vinculação de Responsáveis
+
+O aplicativo conta com um sistema de detecção de quedas que permite conectar o celular do idoso ao celular de um ou mais responsáveis, possibilitando o envio de notificações em situações de emergência.
+
+1. Login do Idoso
+
+Na tela de login, o usuário poderá selecionar a opção "Sou Idoso".
+
+Ao selecionar essa opção, será solicitado um código de vinculação, que deverá ser gerado previamente pelo responsável. Esse código permite conectar o dispositivo do idoso ao cadastro do responsável, estabelecendo a comunicação entre os dois celulares.
+
+2. Vinculação do Responsável ao Idoso
+
+Para realizar a vinculação, o responsável deverá:
+
+1. Acessar sua conta no aplicativo.
+2. Entrar na área de cadastro ou perfil.
+3. Localizar e clicar no botão "Vincular Idoso".
+4. O aplicativo irá gerar um código de vinculação.
+5. Esse código deverá ser inserido no celular do idoso, durante o processo de login.
+
+Após a confirmação do código, os dispositivos estarão vinculados, permitindo que o responsável receba notificações relacionadas à segurança do idoso.
+
+3. Detecção de Quedas e Notificações
+
+Quando o aplicativo identificar uma possível queda, será iniciado automaticamente um temporizador para que o idoso possa confirmar seu estado.
+
+Durante esse período, serão disponibilizadas duas opções:
+
+- "Estou bem": o idoso confirma que está bem, encerrando o alerta e evitando o envio de uma notificação de emergência.
+- "Preciso de ajuda": o idoso informa que necessita de assistência, acionando uma notificação para os responsáveis vinculados.
+
+Caso o temporizador termine sem que o idoso selecione nenhuma das opções, o aplicativo enviará automaticamente uma notificação aos responsáveis, informando sobre a possível queda e a ausência de confirmação do idoso.
+
+4. Simulação de Queda
+
+O aplicativo também possui um botão de "Simular Queda", desenvolvido para testes e demonstrações do sistema.
+
+Essa funcionalidade permite simular uma situação de queda sem a necessidade de derrubar fisicamente o celular, possibilitando verificar:
+
+- O funcionamento do sistema de detecção e do temporizador.
+- A exibição das opções de confirmação de segurança.
+- O envio de notificações aos responsáveis.
+- A comunicação entre os dispositivos vinculados.
+
+5. Objetivo da Funcionalidade
+
+O objetivo desse sistema é proporcionar mais segurança e autonomia aos idosos, permitindo que seus familiares ou responsáveis sejam informados rapidamente sobre possíveis situações de emergência.
+
+A funcionalidade busca facilitar o acompanhamento à distância, reduzir o tempo de resposta em situações de risco e oferecer mais tranquilidade tanto para os idosos quanto para seus responsáveis.
+
+
+interface do Aplicativo 
+
+
 ## Próximos passos
 
 - Frequência dos remédios (dias da semana, intervalos e tratamento com data final).
